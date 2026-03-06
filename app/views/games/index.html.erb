@@ -1,0 +1,52 @@
+<div class="min-h-screen bg-gradient-to-br from-blue-900 to-blue-700 p-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-8">
+      <h1 class="text-6xl font-bold text-white mb-2 drop-shadow-lg">Blackjack</h1>
+      <p class="text-xl text-blue-100">Play against the dealer</p>
+    </div>
+
+    <div class="bg-white rounded-xl p-8 mb-6 shadow-lg">
+      <p class="text-center text-lg text-gray-700 mb-6">Welcome to Blackjack! Try to get a hand closer to 21 than the dealer without going over.</p>
+
+      <%= button_to "Deal New Game", games_path, method: :post, class: "block mx-auto px-8 py-4 bg-blue-900 text-white text-lg font-bold rounded-lg hover:bg-blue-800 transition-all hover:-translate-y-1 shadow-md" %>
+    </div>
+
+    <div class="bg-white rounded-xl p-8 shadow-lg">
+      <h3 class="text-2xl font-bold text-blue-900 mb-4">Game Rules</h3>
+      <ul class="space-y-3 text-gray-700">
+        <li class="flex items-start">
+          <span class="mr-3">•</span>
+          <span>Cards 2-10 are worth their face value</span>
+        </li>
+        <li class="flex items-start">
+          <span class="mr-3">•</span>
+          <span>Face cards (J, Q, K) are worth 10 points</span>
+        </li>
+        <li class="flex items-start">
+          <span class="mr-3">•</span>
+          <span>Aces are worth 1 or 11 points (the best value is chosen automatically)</span>
+        </li>
+        <li class="flex items-start">
+          <span class="mr-3">•</span>
+          <span>Get as close to 21 as possible without going over</span>
+        </li>
+        <li class="flex items-start">
+          <span class="mr-3">•</span>
+          <span>If you get exactly 21 with two cards, that's a Blackjack and you win immediately</span>
+        </li>
+        <li class="flex items-start">
+          <span class="mr-3">•</span>
+          <span>Hit: Take another card</span>
+        </li>
+        <li class="flex items-start">
+          <span class="mr-3">•</span>
+          <span>Stand: Stop taking cards and let the dealer play</span>
+        </li>
+        <li class="flex items-start">
+          <span class="mr-3">•</span>
+          <span>Dealer must hit on 16 or lower and stand on 17 or higher</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>

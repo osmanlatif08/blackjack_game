@@ -1,0 +1,49 @@
+/*
+ * This is a manifest file that'll be compiled into application.css.
+ *
+ * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
+ * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
+ * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
+ * depending on specificity.
+ *
+ * Consider organizing styles into separate files for maintainability.
+ */
+
+/* Custom animations */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 92px;
+  background: #ffffff;
+  border: 2px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #111827;
+  box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.15), inset 0 1px 0 rgba(255,255,255,0.8);
+  animation: slideIn 0.3s ease-out;
+  user-select: none;
+}
+
+.card-hidden {
+  background: linear-gradient(135deg, #1e3a8a 25%, #1d4ed8 25%, #1d4ed8 50%, #1e3a8a 50%, #1e3a8a 75%, #1d4ed8 75%);
+  background-size: 16px 16px;
+  border-color: #1e3a8a;
+  color: transparent;
+  box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+
