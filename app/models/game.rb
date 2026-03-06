@@ -45,7 +45,7 @@ class Game
       if dealer_blackjack?
         @result  = :push
         @message = "Push! Both have blackjack."
-        @state.  = STATES[:finished]
+        @state  = STATES[:finished]
       else
         @result  = :player_blackjack
         @message = "Blackjack! You win!"
